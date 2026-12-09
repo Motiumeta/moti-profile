@@ -22,7 +22,7 @@ The website consists of six interconnected pages linked by a consistent navigati
 * **Multimedia:** Native HTML5 `<audio>`, `<video>`, and `<iframe>` for YouTube.
 * **Tables:** Used for structuring education and skill data.
 
-*(Note: As per the lab exercise requirements, no CSS or JavaScript has been used in this version. Styling will be added in future iterations.)*
+*(Styling is provided by `styles/style.css` — linked from all six pages, with CSS custom properties, Flexbox, Grid and media queries.)*
 
 ## 🚀 How to Run Locally
 1. Clone this repository:
